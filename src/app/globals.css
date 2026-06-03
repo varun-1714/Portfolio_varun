@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-accent: #C4F8FF;
+  --color-dark-bg: #031420;
+  --color-dark-surface: #0F4B70;
+  
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-heading: 'Boreck Display', 'Playfair Display', Georgia, serif;
+}
+
+:root {
+  --background: #031420;
+  --foreground: #e0f2fe;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+}
+
+/* Glassmorphism utilities */
+.glass {
+  background: rgba(15, 75, 112, 0.15); /* Based on dark surface #0F4B70 */
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(196, 248, 255, 0.12); /* Accent border #C4F8FF */
+}
+
+.glass-card {
+  background: rgba(3, 20, 32, 0.65); /* Based on dark bg #031420 */
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(196, 248, 255, 0.18); /* Accent border #C4F8FF */
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.6);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--background);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(196, 248, 255, 0.25);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-accent);
+}
+
+/* Neon Text Glow */
+.text-glow-accent {
+  text-shadow: 0 0 10px rgba(196, 248, 255, 0.4), 0 0 20px rgba(196, 248, 255, 0.15);
+}
+
